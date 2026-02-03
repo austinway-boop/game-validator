@@ -1,0 +1,171 @@
+{
+  "description": "Genres where player demand exceeds supply, allowing rough/fast games to succeed",
+  "window_status": "OPEN",
+  "window_estimate": "2024-2026, closing as larger studios catch on",
+  
+  "active_conjunctions": [
+    {
+      "name": "Friend-Slop / Co-op Chaos",
+      "status": "PEAK",
+      "trigger_games": ["Lethal Company", "Content Warning"],
+      "characteristics": [
+        "Silly multiplayer chaos",
+        "Streamable/clipable moments",
+        "Jank is feature not bug",
+        "4-player focus",
+        "Short session loops"
+      ],
+      "dev_time": "2-8 months",
+      "success_examples": [
+        { "name": "Peak", "copies": 4500000, "dev_time": "1 month jam + polish" },
+        { "name": "RV There Yet", "concurrent_players": 100000, "dev_time": "8 weeks" },
+        { "name": "PADDLE PADDLE PADDLE", "copies": 100000 }
+      ],
+      "opportunity_score": 95,
+      "window_remaining": "12-18 months"
+    },
+    {
+      "name": "Horror Casino / Gambling Horror",
+      "status": "EMERGING",
+      "trigger_games": ["Buckshot Roulette"],
+      "characteristics": [
+        "Horror tension + gambling mechanics",
+        "High stakes feeling",
+        "Quick sessions",
+        "Easy to stream"
+      ],
+      "dev_time": "2-6 months",
+      "success_examples": [
+        { "name": "Buckshot Roulette", "reviews": 30000, "dev_time": "2 months" },
+        { "name": "CloverPit", "status": "Rising" },
+        { "name": "CLICKOLDING", "status": "Horror + Idle hybrid" }
+      ],
+      "opportunity_score": 90,
+      "window_remaining": "18-24 months"
+    },
+    {
+      "name": "First-Person Job Simulator",
+      "status": "HOT",
+      "trigger_games": ["Supermarket Simulator"],
+      "characteristics": [
+        "Shop/business management in first person",
+        "Asset store friendly",
+        "Satisfying loops (stocking, organizing)",
+        "Can add horror/comedy twist"
+      ],
+      "dev_time": "6-12 months",
+      "success_examples": [
+        { "name": "Supermarket Simulator", "status": "Defining title" },
+        { "name": "Roadside Research", "wishlists": 250000 },
+        { "name": "Gas Station Simulator", "reviews": 20000 }
+      ],
+      "opportunity_score": 85,
+      "window_remaining": "6-12 months"
+    },
+    {
+      "name": "Idle / Incremental",
+      "status": "HOT",
+      "trigger_games": ["BANANA viral", "Desktop Defender"],
+      "characteristics": [
+        "Simple mechanics, deep progression",
+        "Background play friendly",
+        "Very fast to develop",
+        "Steam Next Fest friendly"
+      ],
+      "dev_time": "2-6 months",
+      "success_examples": [
+        { "name": "Desktop Defender", "dev_time": "2 weeks", "festival": "Top 50 Next Fest" },
+        { "name": "BANANA", "status": "Viral phenomenon" },
+        { "name": "A Game About Feeding A Black Hole", "status": "Rising" }
+      ],
+      "opportunity_score": 80,
+      "window_remaining": "12-18 months"
+    },
+    {
+      "name": "Horror (General)",
+      "status": "EVERGREEN",
+      "trigger_games": ["Phasmophobia", "Lethal Company"],
+      "characteristics": [
+        "6.5% success rate (3x platformers)",
+        "Accepts rough graphics",
+        "Short dev cycles possible",
+        "Extremely streamable"
+      ],
+      "dev_time": "3-12 months",
+      "success_examples": [
+        { "name": "Lethal Company", "copies": 10000000 },
+        { "name": "Garten of Banban", "series_reviews": 13276 }
+      ],
+      "opportunity_score": 85,
+      "window_remaining": "Evergreen - always viable"
+    }
+  ],
+  
+  "closing_conjunctions": [
+    {
+      "name": "Survivor-likes / VS-likes",
+      "status": "NARROWING",
+      "note": "Window still open but quality bar rising. Need strong differentiation.",
+      "opportunity_score": 60
+    },
+    {
+      "name": "Roguelike Deckbuilders",
+      "status": "OLIGOPOLY",
+      "note": "Too many high-quality entries. Window essentially closed for new entrants.",
+      "opportunity_score": 30
+    }
+  ],
+  
+  "opportunity_formula": {
+    "score_factors": [
+      { "factor": "Player demand exceeds supply", "weight": 0.30 },
+      { "factor": "Big studios haven't entered yet", "weight": 0.25 },
+      { "factor": "Short dev time viable", "weight": 0.20 },
+      { "factor": "Streamer appeal", "weight": 0.15 },
+      { "factor": "Recent breakout successes", "weight": 0.10 }
+    ]
+  },
+  
+  "genre_lifecycle": {
+    "phases": {
+      "proto": {
+        "description": "Weird rough game inspires developers",
+        "opportunity": "MAXIMUM",
+        "example": "Magic Survival before Vampire Survivors"
+      },
+      "definer": {
+        "description": "Hit game defines genre, dominates market",
+        "opportunity": "HIGH for fast followers",
+        "example": "Vampire Survivors defining survivor-likes"
+      },
+      "variant_window": {
+        "description": "Fans hungry for anything similar",
+        "opportunity": "HIGH - best window for small teams",
+        "example": "Current friend-slop moment"
+      },
+      "oligopoly": {
+        "description": "Big studios enter, raise quality bar",
+        "opportunity": "LOW - window closing",
+        "example": "Current roguelike deckbuilder state"
+      }
+    }
+  },
+  
+  "recommendation": {
+    "for_first_time_devs": [
+      "Horror (any variant)",
+      "Idle/Incremental",
+      "Friend-slop (if can do multiplayer)"
+    ],
+    "for_solo_devs": [
+      "Job Simulator",
+      "Idle/Incremental", 
+      "Horror"
+    ],
+    "for_small_teams": [
+      "Friend-slop",
+      "Horror + twist",
+      "Survivor-like with strong differentiation"
+    ]
+  }
+}

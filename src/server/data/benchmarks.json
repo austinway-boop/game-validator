@@ -1,0 +1,211 @@
+{
+  "steam_market_2025": {
+    "total_games_released": 20282,
+    "games_with_1000_reviews": 608,
+    "overall_success_rate": 0.0299,
+    "median_revenue_all": 4000,
+    "median_revenue_over_10_dollars": 17000,
+    "trend": "Success rate INCREASING (2.44% in 2024 → 2.99% in 2025)"
+  },
+  
+  "wishlist_benchmarks": {
+    "visibility_threshold": {
+      "reviews": 10,
+      "effect": "Steam unlocks Discovery Queue traffic"
+    },
+    "viability_threshold": {
+      "reviews": 1000,
+      "estimated_revenue": 150000,
+      "effect": "Daily Deals eligibility"
+    },
+    "conversion_rates": {
+      "bronze": { "wishlists_max": 5000, "conversion": 0.15 },
+      "silver": { "wishlists_min": 5000, "wishlists_max": 40000, "conversion": 0.20 },
+      "gold": { "wishlists_min": 40000, "wishlists_max": 100000, "conversion": 0.23 },
+      "diamond": { "wishlists_min": 100000, "conversion": 0.25 }
+    },
+    "festival_performance": {
+      "bronze": { "wishlists": "0-999" },
+      "silver": { "wishlists": "1000-6999" },
+      "gold": { "wishlists": "7000-9999" },
+      "diamond": { "wishlists": "10000+" }
+    }
+  },
+  
+  "demo_playtime_benchmarks": {
+    "bronze": { "median_minutes": 7, "percentile": 50 },
+    "silver": { "median_minutes": 18, "percentile": 75 },
+    "gold": { "median_minutes": 38, "percentile": 90 },
+    "diamond": { "median_minutes": 65, "percentile": 99 },
+    "magic_indicator": {
+      "threshold": 50,
+      "meaning": "If median >50 min, game has 'magic' - everything goes viral naturally"
+    }
+  },
+  
+  "price_psychology": {
+    "impulse_zone": {
+      "range": [0.99, 4.99],
+      "behavior": "Streamers say 'JUST BUY IT'. No wishlist waiting.",
+      "viral_coefficient": "HIGH",
+      "examples": ["Vampire Survivors ($3)", "Buckshot Roulette"]
+    },
+    "uncanny_valley": {
+      "range": [10, 25],
+      "behavior": "Not prestigious enough to hype, not cheap enough to impulse buy",
+      "viral_coefficient": "LOW",
+      "warning": "AVOID this range for streamable games"
+    },
+    "premium_zone": {
+      "range": [30, 60],
+      "behavior": "Requires hype, reviews, proof of value",
+      "viral_coefficient": "MEDIUM",
+      "requirement": "Need strong marketing, reviews, word-of-mouth"
+    },
+    "optimal_indie_prices": {
+      "short_game": { "hours": "1-5", "price": [2.99, 7.99] },
+      "medium_game": { "hours": "5-20", "price": [9.99, 19.99] },
+      "long_game": { "hours": "20+", "price": [19.99, 29.99] }
+    }
+  },
+  
+  "development_benchmarks": {
+    "rapid_release_targets": {
+      "first_game": "1-9 months",
+      "experienced": "Up to 24 months",
+      "warning": "Multi-year first games have catastrophic failure rate"
+    },
+    "team_size_by_scope": {
+      "jam_game": { "team": 1, "months": "0.5-2" },
+      "small_indie": { "team": "1-2", "months": "3-12" },
+      "medium_indie": { "team": "2-5", "months": "12-24" },
+      "large_indie": { "team": "5-15", "months": "24-48" }
+    },
+    "iteration_velocity": {
+      "optimal": "2-week release cycles during EA",
+      "minimum": "Monthly updates",
+      "insight": "Speed of iteration = amount learned"
+    }
+  },
+  
+  "mobile_soft_launch": {
+    "technical_test_countries": {
+      "primary": "Philippines",
+      "cpi": "<$0.5",
+      "english_speakers": 0.9258,
+      "goal": "Find tracking bugs, early retention issues"
+    },
+    "monetization_test_countries": {
+      "primary": ["Denmark", "Australia", "UK", "Nordic"],
+      "goal": "Get KPIs representative of global launch"
+    },
+    "critical_kpis": {
+      "D1_retention": { "good": 0.40, "great": 0.50 },
+      "D7_retention": { "good": 0.20, "great": 0.30 },
+      "D30_retention": { "good": 0.10, "great": 0.15 },
+      "LTV_to_CPI": { "minimum": 1.0, "healthy": 3.0 }
+    }
+  },
+  
+  "viral_indicators": {
+    "streamer_appeal": {
+      "high": ["Multiplayer chaos", "Horror", "Funny failures", "Competitive"],
+      "medium": ["Visual spectacle", "Story reveals", "Speedrun potential"],
+      "low": ["Single-player slow", "Text-heavy", "Complex systems"]
+    },
+    "organic_pickup_signals": [
+      "Small streamers playing unprompted",
+      "Discord growing without promotion",
+      "Reddit posts getting organic traction",
+      "Wishlists exceeding comparable titles"
+    ],
+    "capsule_art_difficulty": {
+      "easy": ["Horror (monster + red text)", "Minimalist", "Character focus"],
+      "hard": ["Complex scenes", "Abstract concepts", "Multiple characters"]
+    }
+  },
+  
+  "validation_timeline": {
+    "phase_1_concept": {
+      "duration": "1-2 weeks",
+      "activities": ["Genre research", "Competitor analysis", "Play 30+ games in genre"],
+      "kill_criteria": "Genre success rate <0.5%"
+    },
+    "phase_2_prototype": {
+      "duration": "2-4 weeks", 
+      "activities": ["Build playable core loop", "Itch.io release", "r/playmygame post"],
+      "kill_criteria": "No organic interest, playtime <10 min"
+    },
+    "phase_3_market": {
+      "duration": "4-8 weeks",
+      "activities": ["Steam Coming Soon", "Track wishlist velocity", "Festival participation"],
+      "success_signals": {
+        "wishlist_velocity": ">100/day organic",
+        "demo_playtime": ">30 min median",
+        "festival_rank": "Top 50%"
+      },
+      "kill_criteria": "No wishlist traction after 2 festivals"
+    },
+    "decision_point": "If no organic traction by month 3, pivot or kill"
+  },
+  
+  "revenue_multipliers": {
+    "reviews_to_revenue": {
+      "conservative": 30,
+      "typical": 40,
+      "optimistic": 50,
+      "formula": "revenue = reviews × price × multiplier"
+    },
+    "launch_week_patterns": {
+      "typical_launch_week_pct": 0.20,
+      "with_marketing": 0.30,
+      "viral": 0.50
+    }
+  },
+  
+  "anti_patterns": {
+    "development": [
+      { "pattern": "Multi-year first game", "failure_rate": 0.95 },
+      { "pattern": "Scope creep", "failure_rate": 0.80 },
+      { "pattern": "Ignoring market feedback", "failure_rate": 0.90 },
+      { "pattern": "5+ genre mashup", "failure_rate": 0.95 }
+    ],
+    "marketing": [
+      { "pattern": "Running ads pre-launch", "waste": "HIGH" },
+      { "pattern": "Discord promotional posts", "engagement": "LOW" },
+      { "pattern": "Describing as 'casual'", "steam_death": true }
+    ],
+    "monetization": [
+      { "pattern": "Price in uncanny valley ($10-25)", "conversion_loss": "SIGNIFICANT" },
+      { "pattern": "Punishment-avoidance F2P", "ltv_ratio": 0.33 }
+    ]
+  },
+  
+  "success_stories_rapid": [
+    {
+      "game": "Peak",
+      "dev_time": "4-6 months",
+      "copies": 4500000,
+      "price": 8,
+      "key": "Co-op chaos during burnout from main project"
+    },
+    {
+      "game": "20 Minutes Till Dawn",
+      "dev_time": "3 months",
+      "week1_revenue": 538000,
+      "price": 2.99,
+      "key": "Hot genre (VS-like) + early itch validation"
+    },
+    {
+      "game": "Buckshot Roulette",
+      "dev_time": "2 months",
+      "reviews": 30000,
+      "key": "Horror + gambling mashup, highly streamable"
+    },
+    {
+      "game": "Desktop Defender",
+      "dev_time": "2 weeks core",
+      "key": "Idle game, 200→20K wishlists during Next Fest (100x)"
+    }
+  ]
+}
